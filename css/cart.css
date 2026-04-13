@@ -1,0 +1,97 @@
+/* Page */
+.cart-page{
+padding:60px 10%;
+max-width:800px;
+margin:auto;
+}
+
+.cart-page h2{
+text-align:center;
+margin-bottom:40px;
+color:#2E7D32;
+font-size:32px;
+}
+
+/* Cart Items Container */
+#cart-items{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+/* Each Item */
+#cart-items div{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+padding:15px 20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+#cart-items div:hover{
+transform:translateY(-3px);
+}
+
+/* Text inside item */
+#cart-items div{
+font-size:16px;
+color:#333;
+}
+
+/* Remove Button */
+#cart-items button{
+background:#e53935;
+color:white;
+border:none;
+padding:6px 12px;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+#cart-items button:hover{
+background:#c62828;
+}
+
+/* Total Section */
+.cart-page h3{
+margin-top:30px;
+text-align:center;
+font-size:22px;
+color:#222;
+}
+
+/* Clear Cart Button */
+.cart-page > button{
+display:block;
+margin:20px auto 0;
+background:#FF7A00;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+}
+
+.cart-page > button:hover{
+background:#e66d00;
+}
+
+/* Responsive */
+@media (max-width: 600px){
+
+    #cart-items div{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+    }
+
+    #cart-items button{
+   align-self: flex-end;
+    }
+}

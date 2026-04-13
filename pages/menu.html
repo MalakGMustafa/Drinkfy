@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Menu</title>
+
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../css/menu.css">
+
+    </head>
+
+    <body>
+
+        <header>
+            <nav class="navbar">
+                <h2 class="logo">Drinkfy</h2>  
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="cart.html">View Cart</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>  
+            </nav>
+        </header>
+
+        <section class="menu">
+
+            <h2>Our Menu</h2>
+
+            <div class="menu-container">
+
+                <div class="menu-card">
+                    <img src="../images/orange.jpg">
+                    <h3>Orange Juice</h3>
+                    <p>Fresh & Zesty</p>
+                    <span>$5</span>
+                    <button onclick="addToCart('Orange Juice',5)">Add</button>
+                </div>
+
+                <div class="menu-card">
+                    <img src="../images/Strawberry.jpg">
+                    <h3>Strawberry Smoothie</h3>
+                    <p>Sweet & Creamy</p>
+                    <span>$8</span>
+                    <button onclick="addToCart('Strawberry Smoothie',8)">Add</button>
+                </div>
+
+                <div class="menu-card">
+                    <img src="../images/mango.webp">
+                    <h3>Mango Shake</h3>
+                    <p>Sweet & Tropical</p>
+                    <span>$6</span>
+                    <button onclick="addToCart('Mango Shake',6)">Add</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <script src="../Scripts/cart.js"></script>
+
+    </body>
+</html>
