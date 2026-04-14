@@ -2,7 +2,7 @@
 .hero{
     height:85vh;
     background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
-    url("/images/drinks.jpg");
+    url("images/drinks.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
